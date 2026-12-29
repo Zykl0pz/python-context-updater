@@ -95,7 +95,8 @@ language_map = {
     '.v': 'V', '.re': 'ReasonML', '.res': 'ReScript', '.csv': 'CSV', '.docx': 'Word Document',
     '.xlsx': 'Excel Spreadsheet', '.pptx': 'PowerPoint Presentation', '.odt': 'OpenDocument Text',
     '.ods': 'OpenDocument Spreadsheet', '.odp': 'OpenDocument Presentation', '.ipynb': 'Jupyter Notebook',
-    '.ini': 'INI Config', '.cfg': 'Config File', '.toml': 'TOML', '.pdf': 'PDF Document',  '.mjs': 'MJS'
+    '.ini': 'INI Config', '.cfg': 'Config File', '.toml': 'TOML', '.pdf': 'PDF Document',  '.mjs': 'MJS',
+    '.bas': 'Visual Basic'
 }
 
 # Nombres especiales de archivos de entorno (sin extensión)
